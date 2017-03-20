@@ -1,4 +1,4 @@
-# __Phoenix-Quadrocopter__
+# __DIY-Quadrocopter__
 
 Willkommen zum Quadrocopter Wiki!
 
