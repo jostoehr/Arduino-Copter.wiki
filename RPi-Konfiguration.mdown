@@ -1,1 +1,1 @@
-# __RPi Konfiguration__:
+# __RPi-Konfiguration__:
