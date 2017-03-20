@@ -58,6 +58,9 @@ Da LiPo Akkus mit dem falschen Ladegerät zerstört bzw. brennen/expolodieren k�
 
 ## __3. Erste Schritte__
 
+### __Raspberry Pi Konfiguration__:
+Als erstes sollte eine geeignete Konfiguration des Raspberry Pi vorgenommen werden, da diese für die spätere Entwicklung und auch Kommunikation wichtig ist.
+[RPi Konfiguration](rpi-konfiguration)
 
 ## __4. Software__
 
