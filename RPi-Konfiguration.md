@@ -1,3 +1,7 @@
+[< Home](home)
+
+------
+
 Da ich auf meinem Arbeitsrechner mit Windows 10 arbeite sind die folgenden Schritte auch für Windows beschrieben.
 
 Um den Raspberry Pi starten zu können wird erst einmal ein Betriebssystem auf der Micro-SD Karte benötigt. Hierfür verwende ich das [Raspian Jessie Lite](https://www.raspberrypi.org/downloads/raspbian/). Um dieses Image dann auf die SD Karte zu brennen bietet sich das Programm [Win32DiskImager](https://sourceforge.net/projects/win32diskimager/) an. Damit kann auch zu einem späteren Zeitpunkt ein Backup der kompletten SD Karte vorgenommen werden.

@@ -1,3 +1,7 @@
+[< Home](home)
+
+------
+
 Hier sind die verwendeten Materialien die ich für meinen Quadrocopter gekauft habe, in Klammer sind meine gezahlten Preise angegeben.
 Aktuell bin habe ich für das Projekt ca. 260€ ausgegeben. Ich habe aber statt viele Einzelteile zu bestellen ein Raspberry Pi Starter Kit bestellt bei dem bereits die Jumper Wires und ein Breadboard usw. dabei war. Außerdem sind in dieser Liste hier diverse Werkzeuge die im Laufe des Zusammenbaus benötigt werden nicht aufgelistet, da ich hier bereits alles vorhanden hatte.
 Hierfür habe ich noch eine kurze Werkzeugliste erstellt.
