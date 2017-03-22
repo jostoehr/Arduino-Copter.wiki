@@ -4,7 +4,7 @@
 
 ## __Motoren und Propeller__:
 
-![motor.jpg](/images/motor.jpg)
+![motor.jpg](/img/motor.jpg)
 
 Vorab eine Warnung: die Propeller blades schneiden quasi durch die Luft und heißen nicht umsonst so. Deshalb sollte man immer sehr vorsichtig sein, da ein Propeller auch einem Menschen ernsthafte Verletzungen zufügen kann. Deshalb lieber immer genug Abstand zum Quadrocopter haben und eine Möglichkeit zum wegrennen haben.
 
