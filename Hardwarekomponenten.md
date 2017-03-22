@@ -1,4 +1,14 @@
-## __Motor und Propeller__:
+## __Motoren und Propeller__:
+
+Vorab eine Warnung: die Propeller blades schneiden quasi durch die Luft und heißen nicht umsonst so. Deshalb sollte man immer sehr vorsichtig sein, da ein Propeller auch einem Menschen ernsthafte Verletzungen zufügen kann. Deshalb lieber den Quadrocopter mal abstürzen lassen als versuchen ihn irgendwie zu fangen.
+
+Es gibt viele verschieden Variationen von Propellern. Hier ist es schwer zu sagen welches die richtigen sind aber man sollte beachten, dass Propeller und Motoren immer zusammenarbeiten müssen. Für ein Set von Propellern muss also ein Set von Motoren verwendet werden, welche die Propeller sowohl beschleunigen als auch bremsen können. Je leichter der Propeller, desto mehr Motoren können verwendet werden.
+
+Es macht also Sinn ein bereits oft getestetes Set aus Propellern und Motoren zu kaufen. Dabei ist das DJI F450 eine gut bewertete Kombinationen von Benutzern, die bereits mehrere diverse Propeller und Motoren getestet haben.
+
+Die Motoren für Quadrocopter bezeichnet man als "brushless": Beim Brushless-Motor wird die Drehung des Rotors durch zwei Magnetfelder erreicht und ein Regler ersetzt die Kohlebürsten eines Bürsten-Elektromotors der so die Magnetfelder steuert. Der Regler (hier ESC E300) hier ist unbedingt notwendig, da der Brushless-Motor nicht direkt an Gleichspannung betrieben werden kann, sondern er benötigt eine Steuerelektronik, die ein dreiphasen-Wechselfeld erzeugt. 
+
+Brushless-Motoren sind also Drehstrom-Synchronmotoren bei denen die Wicklungen in drei Magnetfelder nacheinander in Gleichspannung gelegt werden. Zur Versorgung des Motors sind drei Außenleiter notwendig über die rotierend Phasen (Strom) geschalten werden. Werden zwei von drei um 120 Grad versetzte Wicklungen unter Strom gesetzt, entsteht ein Magnetfeld, das den Rotor mit Permanentmagneten mitnimmt und in Drehung versetzt. Da die Wicklungen sinusförmig und zeitlich gesteuert um 120 Grad versetzt, unter Strom gesetzt werden, entsteht das „rotierende“ magnetische Drehfeld und der Rotor dreht sich weiter.
 
 * Raspberry Pi B+:
 

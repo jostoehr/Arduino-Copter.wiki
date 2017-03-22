@@ -72,7 +72,7 @@ Somit beschreibt der folgende Artikel alle wichtigen Komponenten eines Quadrocop
 ### __Raspberry Pi Konfiguration__:
 Als erstes sollte eine geeignete Konfiguration des Raspberry Pi vorgenommen werden, da diese für die spätere Entwicklung und auch Kommunikation wichtig ist.
 
-[RPi Konfiguration](rpi-konfiguration)
+* [RPi Konfiguration](rpi-konfiguration)
 
 ## __5. Software__
 
