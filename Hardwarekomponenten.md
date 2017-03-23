@@ -12,6 +12,7 @@ Es gibt viele verschieden Variationen von Propellern. Hier ist es schwer zu sage
 
 Es macht also Sinn ein bereits oft getestetes Set aus Propellern und Motoren zu kaufen. Dabei ist das DJI F450 eine günstige und auch gut bewertete Kombinationen von Benutzern, die bereits mehrere diverse Propeller und Motoren getestet haben.
 
+### Brushless-Motoren
 Die Motoren für Quadrocopter bezeichnet man als "brushless": Beim Brushless-Motor wird die Drehung des Rotors durch zwei Magnetfelder erreicht und ein Regler ersetzt die Kohlebürsten eines Bürsten-Elektromotors der so die Magnetfelder steuert. Der Regler (hier ESC E300) hier ist unbedingt notwendig, da der Brushless-Motor nicht direkt an Gleichspannung betrieben werden kann, sondern er benötigt eine Steuerelektronik, die ein dreiphasen-Wechselfeld erzeugt. 
 
 ![brushless_animation.gif](img/hardwarekomponenten/brushless_animation.gif)
@@ -50,7 +51,7 @@ Da ein Quadrocopter viel an Leistung benötigt aber gleichzeitig auch so leicht 
 * 20-30C: Burst Power einer Batterie, hier 20-30 mal die Kapazität von 2200mAh - der Akku kann also mit Power Burst 44-66A erbringen.  
 * 2C: steht nur manchmal dabei, steht für wie schnell der Akku aufgeladen werden kann. Bei 1C also 2200mA und bei 2C - 4400mAh. 
 
-Mit all diesem Wissen ist nun klar dass ein LiPo-Akku vorsichtig behandelt werden muss und auch nicht falsch benutzt werden darf. Sie müssen vorsichtig gelade und entladen werden, außerdem sollte nicht unter ein gewisses Limit entladen werden, da es dann gefährlich wird wieder zu laden. Deshalb haben die Akkus ein gewisses Sicherheitsschaltsystem um gegen Kurzschlüsse zu schützen. Auch muss der Akku mit einem speziellen LiPo-Ladegerät geladen werden, welches die Möglichkeit hat die Ladegeschwindigkeit zu regulieren anhand von dem was es bei der Batterie ermittelt. Sobal der LiPo-Akku mehr als eine Zelle hat ist wichtig dass das Ladegerät eine Balancefunktion besitzt, welche die Spannung in den einzelnen LiPo Zellen gleichmäßig verteilt. Außerdem sollte das Ladegerät nach dem Vollladen automatisch abschalten. Somit also für ein geeignetes Ladegerät lieber mal 10€ mehr ausgeben und nicht zu arg sparen.
+Mit all diesem Wissen ist nun klar dass ein LiPo-Akku vorsichtig behandelt werden muss und auch nicht falsch benutzt werden darf. Sie müssen vorsichtig geladen und entladen werden, außerdem sollte nicht unter ein gewisses Limit entladen werden, da es dann gefährlich wird wieder zu laden. Deshalb haben die Akkus ein gewisses Sicherheitsschaltsystem um gegen Kurzschlüsse zu schützen. Auch muss der Akku mit einem speziellen LiPo-Ladegerät geladen werden, welches die Möglichkeit hat die Ladegeschwindigkeit zu regulieren anhand von dem was es bei der Batterie ermittelt. Sobal der LiPo-Akku mehr als eine Zelle hat ist wichtig dass das Ladegerät eine Balancefunktion besitzt, welche die Spannung in den einzelnen LiPo Zellen gleichmäßig verteilt. Außerdem sollte das Ladegerät nach dem Vollladen automatisch abschalten. Somit also für ein geeignetes Ladegerät lieber mal 10€ mehr ausgeben und nicht zu arg sparen.
 
 ## __Rahmen/Gerüst__:
 
