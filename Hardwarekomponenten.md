@@ -32,7 +32,7 @@ Wer sich für den Microcontroller hier im Detail interessiert findet in Google u
 
 Für RC Modellbau wird generell ein LiPo (lithium polymer) Akku verwendet. Diese haben eine hohe Leistung im Vergleich zum Gewicht. Aber diese große Power mit geringen Gewicht kann sehr schnell zu einer kleinen "Bombe" werden, bei der falschen Behandlung kann der Akku in Flammen aufgehen oder sogar explodieren. Man sollte ihn also immer mit etwas Respekt behandeln: vor allem sollte der Lipo nicht überlastet werden und man sollte immer einen speziellen LiPo Balance Charger verwenden. Auch kann ein Lipo Akku bei der falschen Lagerung über einen längeren Zeitraum zerstört werden.
 
-Woran erkennt man einen überlasteten LiPo-Akku?
+### Woran erkennt man einen überlasteten LiPo-Akku?
 * Spannungseinbrüche unter Last ( < 3.3V pro Zelle)
 * Akku nach Entladung extrem heiß. Wärmer 60°C schadet stark!
 * Volle Ausnutzung der Kapazität. Über 80% Nutzung der Nennkapazität ist nicht sinnvoll.
@@ -40,13 +40,17 @@ Woran erkennt man einen überlasteten LiPo-Akku?
 
 Werden diese 4 Punkte berücksichtigt kann man eine hohe Zyklenanzahl von dem Lipo-Akku erwarten und somit mehr Spaß und Freude daran. 
 
-* Turnigy 2200 mAh 3S Akku:
+Da ein Quadrocopter viel an Leistung benötigt aber gleichzeitig auch so leicht wie möglich sein muss, werden nur LiPo-Akkus für einen Quadrcopter verwendet. Eine normale LiPo Zelle kann eine Leistung von 3.7V erbringen, bei Quadrocoptern werden gerne Akkus eingesetzt, bei denen mehrere von diesen Zellen in Reihe geschaltet werden um eine höhere Leistung zu bringen. Um seine Batterie richtig einordnen zu können beschreibe ich im Folgenden meinen gekauften Akku.
 
+### Turnigy 3S LiPo-Pack 11,1V 2200mAh 20-30C 2C:
 
+* 3S LiPo-Pack: spezifierte Voltzahl, 3S - 3 x 3.7V LiPo Zellen in Reihenschaltung wird zu einer 11.1V Batterie.
+* 11,1V: müsste nach der vorherigen Erklärung klar sein
+* 2200 mAh (milli Ampere Stunden): hat eine Kapazität von 2200 mAh, der Akku kann also eine Leistung mit der spezifierten Voltzahl bei 2200mA für eine Stunde erbringen.
+* 20-30C: Burst Power einer Batterie, hier 20-30 mal die Kapazität von 2200mAh - der Akku kann also mit Power Burst 44-66A erbringen.  
+* 2C: steht nur manchmal dabei, steht für wie schnell der Akku aufgeladen werden kann. Bei 1C also 2200mA und bei 2C - 4400mAh. 
 
-* iMAX B6AC LiPo Balance Charger:
-
-Da LiPo Akkus mit dem falschen Ladegerät zerstört bzw. brennen/expolodieren können ist die Wahl des Ladegeräts eine wichtige Entscheidung. Hier also nicht zu sehr sparen sonder lieber mal 10€ mehr ausgeben für ein gutes Ladegerät. Wichtig hier ist, dass das Ladegerät eine Balancefunktion besitzt, welche die Spannung in den einzelnen LiPo Zellen gleichmäßig verteilt. Außerdem sollte das Ladegerät nach dem Vollladen automatisch abschalten.
+Mit all diesem Wissen ist nun klar dass ein LiPo-Akku vorsichtig behandelt werden muss und auch nicht falsch benutzt werden darf. Sie müssen vorsichtig gelade und entladen werden, außerdem sollte nicht unter ein gewisses Limit entladen werden, da es dann gefährlich wird wieder zu laden. Deshalb haben die Akkus ein gewisses Sicherheitsschaltsystem um gegen Kurzschlüsse zu schützen. Auch muss der Akku mit einem speziellen LiPo-Ladegerät geladen werden, welches die Möglichkeit hat die Ladegeschwindigkeit zu regulieren anhand von dem was es bei der Batterie ermittelt. Sobal der LiPo-Akku mehr als eine Zelle hat ist wichtig dass das Ladegerät eine Balancefunktion besitzt, welche die Spannung in den einzelnen LiPo Zellen gleichmäßig verteilt. Außerdem sollte das Ladegerät nach dem Vollladen automatisch abschalten. Somit also für ein geeignetes Ladegerät lieber mal 10€ mehr ausgeben und nicht zu arg sparen.
 
 ## __Rahmen/Gerüst__:
 
