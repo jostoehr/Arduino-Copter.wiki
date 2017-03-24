@@ -53,19 +53,23 @@ Da ein Quadrocopter viel an Leistung benötigt aber gleichzeitig auch so leicht 
 
 Mit all diesem Wissen ist nun klar dass ein LiPo-Akku vorsichtig behandelt werden muss und auch nicht falsch benutzt werden darf. Sie müssen vorsichtig geladen und entladen werden, außerdem sollte nicht unter ein gewisses Limit entladen werden, da es dann gefährlich wird wieder zu laden. Deshalb haben die Akkus ein gewisses Sicherheitsschaltsystem um gegen Kurzschlüsse zu schützen. Auch muss der Akku mit einem speziellen LiPo-Ladegerät geladen werden, welches die Möglichkeit hat die Ladegeschwindigkeit zu regulieren anhand von dem was es bei der Batterie ermittelt. Sobal der LiPo-Akku mehr als eine Zelle hat ist wichtig dass das Ladegerät eine Balancefunktion besitzt, welche die Spannung in den einzelnen LiPo Zellen gleichmäßig verteilt. Außerdem sollte das Ladegerät nach dem Vollladen automatisch abschalten. Somit also für ein geeignetes Ladegerät lieber mal 10€ mehr ausgeben und nicht zu arg sparen.
 
+### Raspberry Pi Stromquelle
+
+Nun brauchen aber nicht nur die Motoren eine Stromquelle sondern auch der Raspberry Pi. Dieser benötigt aber 5V als Eingangsspannung, die 11,1V aus dem LiPo-Akku würden ihn zerstören. Um also die richtige Spannung für den Raspberry Pi zu erhalten kann man einen DC-DC Wandler zwischen den Akku hängen der aus der 11,1V Spannung eine 5V Spannung erzeugt. Statt eines Spannungswandlers gibt es auch die Möglichkeit einen UBEC (Universal Battery Electronic Controller) zu verwenden, der die Voltzahl auf das reduziert was das Kontrollschaltsystem benötigt. Eine weitere Möglichkeit wäre eine zweite Batterie, zum Beispiel eine kleine Powerbank, die bereits die richtige Spannung liefert. Dadurch sinkt die Kapazität des LiPo-Akkus nicht so schnell aber der Quadrocopter muss mehr Gewicht tragen. 
+
 ## __Rahmen/Gerüst__:
 
-## __Raspberry Pi B+__:
+Bei vielen DIY Quadrocoptern ist der Rahmen selbstgemacht. Da dies kein wichtiger Aspekt bei mir war habe ich mir ein fertiges Set gekauft, das bereits alles beinhaltet. Wer aber auch hier alles selbst erstellen möchte, sollte sich online mal erkundigen auf was man so achten muss.
+
+Das Gerüst sollte allerdings groß genug sein, damit der Raspberry Pi, die Akkus und benötigte Sensoren darauf Platz finden. Diese Komponenten müssen außerdem fest befestigt werden und vor einem Crash geschützt werden. Eine Befestigungsmöglichkeit wären Velcro Stripes, doppelseitige Klebebänder, Kabelbinder usw.
 
 ## __Sensoren__:
 
+Phoenix hat bisher nur eine Sensor Einheit: den MPU6050 von Aukru. Dieser ist eine IMU (Inertial Measurement Unit) der durch 3 Gyroscopes die Drehwinkel (pitch, roll, yaw) der Achsen und die Beschleunigung (Left-Right, Back-Forward, Up-Down) mit 3 Beschleunigungsmessern misst. Diese 6 Sensoren folgen dem Prinzip der Rechten-Hand-Regel (Daumen - X, Zeigefinger - Y, Mittelfinger - Z). Mit der Rechten-Hand-Regel ist es einfach herauszufinden, welches die positiven Richtungen der Achsen sind. Das folgende Diagramm verdeutlicht dies nocheinmal: 
 
+![mpu6050.png](img/hardwarekomponenten/mpu6050.png)
 
-* Raspberry Pi B+:
+## __Raspberry Pi B+__:
 
 Der Raspberry Pi ist ein Einplatinencomputer von der britischen Rasperry Pi Foundation. Beim Modell B+ stehen 40 GPIO Pins zur Verfügung. Für was ein einzelner Pin steht ist im diesem [Diagramm](https://www.google.de/search?q=J8+Header&rlz=1C1CHBF_deDE712DE712&espv=2&source=lnms&tbm=isch&sa=X&ved=0ahUKEwja2eTjguXSAhUFMJoKHS8dDJEQ_AUIBigB&biw=1536&bih=735#imgrc=1ckeso2zrbzqdM:) zu sehen. Mit dem Raspberry Pi arbeitet man am einfachsten mit einem Linuxsystem wie Ubuntu auf dem Arbeitsrechner, da man hier ein gutes Terminal um sich z.B. per SSH auf den Raspberry Pi zu verbinden. Beim Raspberry Pi an sich bietet sich das Betriebssystem Raspian an (hier das Raspian Jessie Lite). 
-
-* DJI F450 Flame Wheel ARF:
-
-Dieses Kit beinhaltet eine Hauptplatine auf welche die Stromversorgung der Motoren gelötet wird. An diese Platine werden die 4 mitgelieferten Arme montiert. Außerdem beinhaltet das Kit 4 ESC E300 Regler, für die 4 E300 Tuning Motoren (E305 wäre der Nachfolger). Außerdem sind noch passende Schrauben im Set dabei und in meinem Fall war noch ein Landegestell mitinbegriffen. Dieses kann aber auch günstig nacherworben werden.
 
