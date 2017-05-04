@@ -13,6 +13,7 @@ Hierfür habe ich noch eine kurze Werkzeugliste erstellt.
 * [2200 mAh Lipo Akku 3S mit 11,1V von Turnigy (22€)](https://www.amazon.de/gp/product/B0046HLX5E/ref=oh_aui_detailpage_o05_s00?ie=UTF8&psc=1)
 * [iMAX B6AC RC Lipo NiMH 3S RC Akku Batterie Digitale Balance Charger Ladegerät (27€ eBay)](http://www.ebay.de/itm/381785374759?_trksid=p2060353.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT)
 * [XT60 Ladekabel mit 4mm Bananenstecker 14AWG Silikonkabel 30cm (6,40€)](https://www.amazon.de/gp/product/B010C118WA/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1)
+* [SunFounder PCA9685 16 Channel 12 Bit PWM Servo Driver](https://www.amazon.de/SunFounder-PCA9685-Channel-Arduino-Raspberry/dp/B014KTSMLA/ref=sr_1_1?ie=UTF8&qid=1493209847&sr=8-1&keywords=sunfounder+pwm)
 * [DROK DC-DC Spannungswandler zu 5V falls RPi auch vom LiPo Strom bekommt (9,56€)](https://www.amazon.de/gp/product/B00IJ353V6/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
 * [XT60 Stromsteckeradapter für LiPo Akku (6,25€)](https://www.amazon.de/gp/product/B01E1LNBG8/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
 * [Aukru MPU-6050 Gyrosensor und Beschleunigungssensor (5,99)](https://www.amazon.de/gp/product/B00PL70P7K/ref=oh_aui_detailpage_o04_s00?ie=UTF8&psc=1)

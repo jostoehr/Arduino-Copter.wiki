@@ -63,11 +63,21 @@ Bei vielen DIY Quadrocoptern ist der Rahmen selbstgemacht. Da dies kein wichtige
 
 Das Gerüst sollte allerdings groß genug sein, damit der Raspberry Pi, die Akkus und benötigte Sensoren darauf Platz finden. Diese Komponenten müssen außerdem fest befestigt werden und vor einem Crash geschützt werden. Eine Befestigungsmöglichkeit wären Velcro Stripes, doppelseitige Klebebänder, Kabelbinder usw.
 
-## __Sensoren__:
+## __Sensoren und Module__:
 
-Phoenix hat bisher nur eine Sensor Einheit: den MPU6050 von Aukru. Dieser ist eine IMU (Inertial Measurement Unit) der durch 3 Gyroscopes die Drehwinkel (pitch, roll, yaw) der Achsen und die Beschleunigung (Left-Right, Back-Forward, Up-Down) mit 3 Beschleunigungsmessern misst. Diese 6 Sensoren folgen dem Prinzip der Rechten-Hand-Regel (Daumen - X, Zeigefinger - Y, Mittelfinger - Z). Mit der Rechten-Hand-Regel ist es einfach herauszufinden, welches die positiven Richtungen der Achsen sind. Das folgende Diagramm verdeutlicht dies nocheinmal: 
+### __PCA9685 16 Channel 12 Bit PWM Servo Driver__:
 
-![mpu6050.png](img/hardwarekomponenten/mpu6050.png)
+![pca9685.jpg](img/hardwarekomponenten/pca9685.jpg)
+
+Das PCA9685 Modul wird benötigt um ein sauberes PWM Signal zu erzeugen. Da der Raspberry Pi nur einen Hardware-PWM besitzt (GPIO18) und selbst bei diesem sogenannte [Jitter](https://de.wikipedia.org/wiki/Jitter) entstehen kann mit dem Raspberry Pi ohne weiteres kein Quadrocopter gut betrieben werden. Das PCA9685 (original von Adafruit) ist ein Breakout-Board mit 16 PWM-Anschlüssen. Die Servomotor-Steuerung ist I2C-gesteuert und verfügt über einen eingebauten Taktgeber, wodurch sie freilaufend ist. Lediglich 2 Pins bieten die Kontrolle der 16 PWM-Ausgänge. Die PWM-Frequenz ist bis ca. 16 KHz einstellbar.   
+
+### __MPU6050__:
+
+![mpu6050.jpg](img/hardwarekomponenten/mpu6050.jpg)
+
+Der MPU6050 ist eine IMU (Inertial Measurement Unit), der durch 3 Gyroscopes die Drehwinkel (pitch, roll, yaw) der Achsen und die Beschleunigung (Left-Right, Back-Forward, Up-Down) mit 3 Beschleunigungsmessern misst. Diese 6 Sensoren folgen dem Prinzip der Rechten-Hand-Regel (Daumen - X, Zeigefinger - Y, Mittelfinger - Z). Mit der Rechten-Hand-Regel ist es einfach herauszufinden, welches die positiven Richtungen der Achsen sind. Das folgende Diagramm verdeutlicht dies nocheinmal: 
+
+![mpu6050axes.png](img/hardwarekomponenten/mpu6050axes.png)
 
 ## __Raspberry Pi B+__:
 

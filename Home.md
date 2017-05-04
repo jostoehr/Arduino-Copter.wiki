@@ -16,6 +16,8 @@ Bild von dem fertigen Quadrocopter
 
 4. [Erste Schritte](#4-erste-schritte)
 
+5. [Zusammenbau](#-zusammenbau)
+
 5. [Software](#5-software)
     
     5.1 [Aufbau](#51-aufbau)
@@ -73,6 +75,12 @@ Somit beschreibt der folgende Artikel alle wichtigen Komponenten eines Quadrocop
 Als erstes sollte eine geeignete Konfiguration des Raspberry Pi vorgenommen werden, da diese für die spätere Entwicklung und auch Kommunikation wichtig ist.
 
 * [RPi Konfiguration](rpi-konfiguration)
+
+## __5. Zusammenbau__
+
+Da das detaillierte Beschreiben des Zusammenbaus hier zuweit führen würde verweise ich gerne auf das Youtube-Tutorial von Arthur Konze. Dieses hat mir sehr weitergeholfen und ich habe mich daran orientiert. Im folgenden Artikel sind aber noch ein Paar Tipps und Tricks aufgeführt, die in bestimmten Situation hilfreich sein könnten.
+
+* [Tipps und Tricks - Zusammenbau](zusammenbau)
 
 ## __5. Software__
 
