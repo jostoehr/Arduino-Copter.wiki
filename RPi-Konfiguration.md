@@ -96,7 +96,7 @@ Um die wichtigsten Entwicklungs-Tools auf dem Device zu installieren führen Sie
 
 #### Installation von rpi-source
 
-Um das Tool rpi-source auf dem Device zu installieren folgen Sie bitte den ["folgenden Schritten"][https://github.com/notro/rpi-source/wiki].
+Um das Tool rpi-source auf dem Device zu installieren folgen Sie bitte den ["folgenden Schritten"](https://github.com/notro/rpi-source/wiki]).
 
 Durch den Aufruf des _rpi-source_ Kommandos wird der zum laufenden Kernel aktuelle Kernel-Source-Tree geladen und im HOME Verzeichnis ausgepackt sowie die Module für das System konfiguriert. Bevor Sie das Kommando ausführen sollten Sie nach einem Update des Kernels somit das System rebooten. 
 
