@@ -15,7 +15,7 @@ Jetzt ist es wichtig den Raspberry Pi in das WLAN zu bringen. Dazu muss die Date
 ```
 network={
 	ssid="IHR WLAN-NAME"
-	psk"IHR WLAN-SCHLÜSSEL"
+	psk="IHR WLAN-SCHLÜSSEL"
 }
 ```
 
