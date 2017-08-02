@@ -1,12 +1,12 @@
-# __DIY Raspberry Pi Quadrocopter__
+# __DIY Arduino Quadcopter__
 
-Willkommen zum Quadrocopter Wiki!
+Welcome to my Quadcopter Wiki!
 
-Bild von dem fertigen Quadrocopter
+--- Pic ---
 
-## Inhaltsverzeichnis
+## Table of Content
 
-1. [Projektbeschreibung](#1-projektbeschreibung)
+1. [Description](#1-description)
 
 2. [Einleitung](#2-einleitung)
 
@@ -37,17 +37,15 @@ Bild von dem fertigen Quadrocopter
     11.1 [Pin Belegung](#111-pin-belegung)
 
 
-## __1. Projektbeschreibung__
+## __1. Description__
 
-Dieses Projekt entstand aus Eigeninitiative und hat als Ziel einen Quadrocopter, der nur durch einen Raspberry Pi B+ gesteuert wird. Vor allem habe ich dieses Projekt aber begonnen, da mein Raspberry Pi ca. 2 Jahre lang nutzlos rumlag und ich kein cooles "einfaches" Projekt fand. Also hab ich mir gedacht, warum keine richtige Herausforderung beginnen. Als ich dann bei einer IT-Zeitschrift herausgefunden habe, dass es bereits Projekt (Quadrocopter von Andy Baker) gibt, bei denen nun ein Raspberry Pi einen Quadrocopter ohne Flugcontroller steuert stand meine Entscheidung schnell fest. Dabei muss ich dazusagen, dass ich mit Motoren und diverse Sensoren ansteuern bereits Erfahrungen gemacht habe, aber keine Ahnung hatte wie ich einen Quadrocopter umsetzen soll.  
+This is a DIY Project to create a selfmade Quadcopter just with an Arduino Uno as well as a RC-Controller. In this case the Arduino completely replaces the flight controller and interacts through a XBee Module with the RC-Controller.
 
-Von meiner Seite aus ist also eine genaue Einarbeitung in das Thema "Quadrocopter" wichtig, vor allem in Bezug auf das Ansteuern der Motoren durch den Raspberry Pi, da bei normalen Drohnen die Steuerung durch einen geeigneten Flugcontroller erfolgt. Bei dem hier benutzten Kit DJI F450 FlameWheel mit E300 Tuning Regler/Motoren wäre ein passender Flugcontroller das DJI Naza M V2.
+First of all, if you want to try build a DIY drone you should read in the topic quadcopter and what's important to know in relation to Arduino. In the following guide you will find a documentation of my experience during my construction of the drone. There will be also a shopping list and other tools you need, but be forewarned: you should be ready to invest a budget of 500€, if you try to rebuild my drone. 
 
-Die Entwicklung wird in der Sprache C erfolgen und die Motoren werden durch Treiber angesteuert und nicht durch eine User-Bibliothek. Der Copter soll am Ende bestenfalls voll Realzeitfähig sein, was aber mit einer bestimmten Benutzersteuerung z.B. durch WLAN nicht gewährleistet wäre. Daher kann die Entwicklung auch zu einer vollautonomen Drohne mit Sensoren übergehen.
+I decided to use te DJI FlameWheel F450 Kit with the E300 Tuning ESC and Motors. If you don't want to programm your drone but only build itself the DJI Naza M V2 would be a suitable flight controller the naza
 
-Zu Beginn werden aber erste Tests durch ein PWM Signal in Python gemacht, da dies am Anfang einiges schneller funktioniert.
-
-Noch eine Sache: ich habe meinem Quadrocopter den Namen "Phoenix" gegeben und werde diesen hier in dem Guide auch statt "der Quadrocopter" verwenden.
+I am working with the Arduino IDE and the Sketches and Librarys are written in a mix of C and C++. In the end, the copter should be as real-timely as possible.
 
 ## __2. Einleitung__
 
