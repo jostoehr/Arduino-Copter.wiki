@@ -12,7 +12,7 @@ Welcome to my Quadcopter Wiki!
 
 3. [Hardware](#3-hardware)
 
-	3.1 [Beschreibung wichtiger Hardwarekomponenten](#31-beschreibung-wichtiger-hardwarekomponenten)
+	3.1 [Important Hardwarecomponents](#31-important hardwarecomponents)
 
 4. [Erste Schritte](#4-erste-schritte)
 
@@ -55,10 +55,9 @@ In the end I want to give you enough information with this guide that you have u
 
 ## __3. Hardware__
 
-Um ein solches Projekt umzusetzen wird eine geeignete Hardware benötigt und man sollte ein Budget von ca. 250-300€ miteinberechnen.
-Die Einkaufsliste, für mein Projekt ist im Folgenden Link zu finden:
+As already described above you need a budget about 400-500€ to realize such a project. In the following is the link to a shopping list and the tools that are essential. 
 
-* [Einkaufsliste](einkaufsliste)
+* [Shoppinglist](shoppinglist)
 
 ### __3.1 Beschreibung wichtiger Hardwarekomponenten__:
 
