@@ -8,7 +8,7 @@ Welcome to my Quadcopter Wiki!
 
 1. [Description](#1-description)
 
-2. [Einleitung](#2-einleitung)
+2. [Introduction](#2-introduction)
 
 3. [Hardware](#3-hardware)
 
@@ -47,11 +47,11 @@ I decided to use te DJI FlameWheel F450 Kit with the E300 Tuning ESC and Motors.
 
 I am working with the Arduino IDE and the Sketches and Librarys are written in a mix of C and C++. In the end, the copter should be as real-timely as possible.
 
-## __2. Einleitung__
+## __2. Introduction__
 
-Dieses Wiki bzw. dieser Guide ist eine Anzahl von Instruktionen wie man richtig einen Quadrocopter selber baut. Da aber ein solches Thema auch sehr komplex und aufwändig ist, werde ich nur bei bestimmten Themen in die Tiefe gehen und vor allem die Aspekte bei denen ich selbst die größeren Probleme hatte näher ins Auge fassen. Vor allem aber sind hier viele Richtlinien zu finden, wie zum Beispiel Hardware und Software zusammen agieren.
+This Wiki or guide is a count of instructions how to create a selfmade Quadcopter. This topic can be really complex (e.g. PID Algorithm), so i can't explain all aspects of this project but you should get a good overview about my software and how to construct and install the hardware. 
 
-Im Endeffekt will ich mit diesem Guide genug Informationen vermitteln, dass du das Prinzip eines Quadrocopters verstanden hast und diesen selbst mit Spaß und Erfolg nachbauen kannst.
+In the end I want to give you enough information with this guide that you have understood the principle of a quadrocopter and can recreate it with fun and success.
 
 ## __3. Hardware__
 
