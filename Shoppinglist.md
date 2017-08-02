@@ -2,11 +2,9 @@
 
 ------
 
-Hier sind die verwendeten Materialien die ich für meinen Quadrocopter gekauft habe, in Klammer sind meine gezahlten Preise angegeben.
-Aktuell bin habe ich für das Projekt ca. 260€ ausgegeben. Ich habe aber statt viele Einzelteile zu bestellen ein Raspberry Pi Starter Kit bestellt bei dem bereits die Jumper Wires und ein Breadboard usw. dabei war. Außerdem sind in dieser Liste hier diverse Werkzeuge die im Laufe des Zusammenbaus benötigt werden nicht aufgelistet, da ich hier bereits alles vorhanden hatte.
-Hierfür habe ich noch eine kurze Werkzeugliste erstellt.
+Here are the used gadget and materials i bought for my quadcopter. 
 
-## __Einkauf__:
+## __Shopping__:
 * [Raspberry Pi Model B+, im Link ist die akutelle Version Modell 3 B angegeben (40€)](https://www.amazon.de/Raspberry-Pi-Prozessor-Quad-Core-cortex-a53/dp/B01CD5VC92/ref=sr_1_2?ie=UTF8&qid=1490006076&sr=8-2&keywords=raspberry+pi+b%2B)
 * [Raspberry Pi Case]()
 * [DJI F450 Framework mit E300 Tuning Regler/Motoren (in eBay für 115€)](http://www.globe-flight.de/DJI-NAZA-ARF-Kit-Quadrokopter-DJI-Flamewheel-F450-E305)
@@ -22,15 +20,14 @@ Hierfür habe ich noch eine kurze Werkzeugliste erstellt.
 * [GPIO Extension Board mit GPIO Cable Adapter + Breadboard(13,00€)](https://www.amazon.de/Raspberry-Kuman-Solderless-Breadboard-resistance/dp/B01LXZQFPF/ref=sr_1_2?ie=UTF8&qid=1490007434&sr=8-2&keywords=raspberry+pi+breadboard)
 
 
-## __Werkzeuge und Materialien__:
-* Lötkobel mit Lötzinn
-* Schrumpfschlauch (am  besten in Rot und Schwarz)
-* Zum schrumpfen optimalerweise einen Heißluftföhn, Feuerzeug geht aber unter anderem auch
-* Kabelbinder
-* Zangen, Seitenschneider
-* Imbusschlüssel
-* Schraubenzieherset
-* Lüsterklemmen
-* Messer und Abisolierzange
-* Voltmeter
-* Sicherheitsnadel
+## __Tools and Materials__:
+* Soldering iron and tin
+* schrinking tube (in best case red and black)
+* heat gun
+* cable ties
+* tongs, side cutter
+* allen key
+* screwdriver set
+* wire stripper
+* voltmeter
+* safety pin
