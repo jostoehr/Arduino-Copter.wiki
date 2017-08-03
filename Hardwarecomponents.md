@@ -41,9 +41,9 @@ The user manual of the motors and ESC controllers can be found in the GitHub rep
 
 ![esc.jpg](img/hardwarekomponenten/esc.jpg)
 
-ESC steht für "electronic speed controller". Der ESC Regler erwartet ein Signal von seinem Flug-Controller welches in Form eines PWM-Signals sein muss. Dieses Konvertiert der Regler zu hohen Leistungsimpulsen und leitet diese an den Motor weiter. Gut zu wissen: im ESC befindet sich ein Microcontroller.
+ESC stands for "electronic speed controller". The ESC takes a single signal from his flight controller and converts that to high power pulses to the motor. The signal from the flight controller is called PWM. Nice to know: in the ESC is a microcontroller.
 
-Wer sich für den Microcontroller hier im Detail interessiert findet in Google unter "Simon Kirby ESC firmware" bestimmt die richtigen Informationen und kann sich in die Open Source Software einlesen. 
+If you're interested in what the microcontroller does in detail, I recommend googling "Simon Kirby ESC firmware" which is open source.
 
 ## __Akkus und Ladegerät__:
 
