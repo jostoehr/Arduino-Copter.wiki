@@ -2,26 +2,42 @@
 
 ------
 
-## __Motoren und Propeller__:
+In this description of the Hardware i used the [Construction Guide](https://github.com/PiStuffing/Quadcopter/blob/master/PhoebeQC.pdf) of Andy Baker, which helps me to explain some components.
+
+## __Motors und Propellers__:
 
 ![motor.jpg](img/hardwarekomponenten/motor.jpg)
 
-Vorab eine Warnung: die Propeller blades schneiden quasi durch die Luft und heißen nicht umsonst so. Deshalb sollte man immer sehr vorsichtig sein, da ein Propeller auch einem Menschen ernsthafte Verletzungen zufügen kann. Somit lieber immer genug Abstand zum Quadrocopter und eine Möglichkeit zum wegrennen haben.
+First the mandatory warning: propellers blades are called so as they cut through the
+air. They are also very capable of cutting through you. Always be careful and always
+be ready to run.
 
-Es gibt viele verschieden Variationen von Propellern. Hier ist es schwer zu sagen welches die richtigen sind aber man sollte beachten, dass Propeller und Motoren immer zusammenarbeiten müssen. Für ein Set von Propellern muss also ein Set von Motoren verwendet werden, welche die Propeller sowohl beschleunigen als auch bremsen können. Je leichter der Propeller, desto mehr Motoren können verwendet werden.
+There's a huge variety of propellers; I can't really give advice as to what's best for
+your setup. The one piece of advice I have learned is that for a given set of props, you
+need to use a set of motors capable of running them both to speed them up and slow
+them down.
 
-Es macht also Sinn ein bereits oft getestetes Set aus Propellern und Motoren zu kaufen. Dabei ist das DJI F450 eine günstige und auch gut bewertete Kombinationen von Benutzern, die bereits mehrere diverse Propeller und Motoren getestet haben.
+The lighter the propeller, the easier it is for a broader set of motors to be used.
 
-### Brushless-Motoren
-Die Motoren für Quadrocopter bezeichnet man als "brushless": Beim Brushless-Motor wird die Drehung des Rotors durch zwei Magnetfelder erreicht und ein Regler ersetzt die Kohlebürsten eines Bürsten-Elektromotors der so die Magnetfelder steuert. Der Regler (hier ESC E300) hier ist unbedingt notwendig, da der Brushless-Motor nicht direkt an Gleichspannung betrieben werden kann, sondern er benötigt eine Steuerelektronik, die ein dreiphasen-Wechselfeld erzeugt. 
+However having spend an awful lot of money trying out motor / propeller
+combinations, my advice would be to buy matched pairs - probably the best I've used
+have been the combination of props and motors made by DJI for their F450 platform,
+and at the other end of the cost spectrum, the props and motors made by T-motor.
+
+### Brushless-Motors
+The motors used for quadcopters are brushless; that means the magnets are attached to
+the spindle, and coils are attached to the body; as current is passed though a could, the
+magnets are attracted to it, and the motors rotates until the motor and could is aligned.
+
+The motors for a quadcopter are called "brushless": that means the rotation of the rotor is achieved by two magnetic fields, and a regulator replaces the carbon brushes of a brush electric motor which thus controls the magnetic fields. The controller (here ESC E300) is absolutely necessary, since the brushless motor can not be operated directly to DC voltage. Instead, it requires a control electronics that generates a three-phase alternating field.
 
 ![brushless_animation.gif](img/hardwarekomponenten/brushless_animation.gif)
 
-Brushless-Motoren sind also Drehstrom-Synchronmotoren bei denen die Wicklungen in drei Magnetfelder nacheinander in Gleichspannung gelegt werden. Zur Versorgung des Motors sind drei Außenleiter notwendig über die rotierend Phasen (Strom) geschalten werden. Werden zwei von drei um 120 Grad versetzte Wicklungen unter Strom gesetzt, entsteht ein Magnetfeld, das den Rotor mit Permanentmagneten mitnimmt und in Drehung versetzt. Da die Wicklungen sinusförmig und zeitlich gesteuert um 120 Grad versetzt, unter Strom gesetzt werden, entsteht das „rotierende“ magnetische Drehfeld und der Rotor dreht sich weiter.
+Brushless motors are therefore three-phase synchronous motors in which the windings in three magnetic fields are successively placed in direct voltage. To supply the motor, three external conductors must be connected via the rotating phases (current). If two out of three windings offset by 120 degrees are energized, a magnetic field is created, which carries the rotor with permanent magnets and sets it in rotation. Since the windings are sinusoidal and offset by 120 degrees, the "rotating" magnetic rotating field is generated and the rotor continues to rotate.
 
-Das User-Manual von den Motoren und ESC-Reglern findet man übrigens im GitHub Repository.
+The user manual of the motors and ESC controllers can be found in the GitHub repository.
 
-## __ESC Regler__:
+## __ESC regulators__:
 
 ![esc.jpg](img/hardwarekomponenten/esc.jpg)
 
