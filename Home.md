@@ -12,7 +12,7 @@ Welcome to my Quadcopter Wiki!
 
 3. [Hardware](#3-hardware)
 
-	3.1 [Important Hardwarecomponents](#31-important hardwarecomponents)
+	3.1 [Important Hardwarecomponents](#31-important-hardwarecomponents)
 
 4. [Erste Schritte](#4-erste-schritte)
 
