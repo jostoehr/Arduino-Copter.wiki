@@ -59,12 +59,12 @@ As already described above you need a budget about 400-500€ to realize such a 
 
 * [Shoppinglist](shoppinglist)
 
-### __3.1 Beschreibung wichtiger Hardwarekomponenten__:
+### __3.1 Important Hardwarecomponents__:
 
-Vor allem bei den einzelnen Hardwarekomponenten ist das Verständnis wie sie funktionieren und zusammenhängen sehr wichtig, da darauf später auch die Software aufbaut.
-Somit beschreibt der folgende Artikel alle wichtigen Komponenten eines Quadrocopters.
+Particularly with the individual hardware components, the understanding of how they work and how they are connected is very important.
+Thus, the following article describes all the important components of a quadrocopter.
 
-* [Hardwarekomponenten](hardwarekomponenten)
+* [Hardwarecomponents](hardwarecomponents)
 
 ## __4. Erste Schritte__
 
