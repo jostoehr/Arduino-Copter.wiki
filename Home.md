@@ -2,7 +2,7 @@
 
 Welcome to my Quadcopter Wiki!
 
---- Pic ---
+![drone_full.jpg](img/drone_full.jpg)
 
 ## Table of Content
 
