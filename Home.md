@@ -68,11 +68,6 @@ Thus, the following article describes all the important components of a quadroco
 
 ## __4. Erste Schritte__
 
-### __Raspberry Pi Konfiguration__:
-Als erstes sollte eine geeignete Konfiguration des Raspberry Pi vorgenommen werden, da diese für die spätere Entwicklung und auch Kommunikation wichtig ist.
-
-* [RPi Konfiguration](rpi-konfiguration)
-
 ## __5. Zusammenbau__
 
 Da das detaillierte Beschreiben des Zusammenbaus hier zuweit führen würde verweise ich gerne auf das Youtube-Tutorial von Arthur Konze. Dieses hat mir sehr weitergeholfen und ich habe mich daran orientiert. Im folgenden Artikel sind aber noch ein Paar Tipps und Tricks aufgeführt, die in bestimmten Situation hilfreich sein könnten.
