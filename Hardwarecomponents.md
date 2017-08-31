@@ -45,57 +45,57 @@ ESC stands for "electronic speed controller". The ESC takes a single signal from
 
 If you're interested in what the microcontroller does in detail, I recommend googling "Simon Kirby ESC firmware" which is open source.
 
-## __Akkus und Ladegerät__:
+## __Batteries and Charger__:
 
-Für RC Modellbau wird generell ein LiPo (lithium polymer) Akku verwendet. Diese haben eine hohe Leistung im Vergleich zum Gewicht. Aber diese große Power mit geringen Gewicht kann sehr schnell zu einer kleinen "Bombe" werden, bei der falschen Behandlung kann der Akku in Flammen aufgehen oder sogar explodieren. Man sollte ihn also immer mit etwas Respekt behandeln: vor allem sollte der Lipo nicht überlastet werden und man sollte immer einen speziellen LiPo Balance Charger verwenden. Auch kann ein Lipo Akku bei der falschen Lagerung über einen längeren Zeitraum zerstört werden.
+Quadcopters are generally powered by LiPo (lithium polymer) batteries. These have a huge power to weight ratio - for the amount of power they can deliver, they weigh very little. But this huge power to weight ratio makes them very similar to a bomb, and if mistreated, they will burst inot flames or explode. Treat the Lipo with respect: especially do not overload it and use always a special Lipo Charger with a balance function. The Lipo can also be destroyed when it is stored for a long time.
 
-### Woran erkennt man einen überlasteten LiPo-Akku?
-* Spannungseinbrüche unter Last ( < 3.3V pro Zelle)
-* Akku nach Entladung extrem heiß. Wärmer 60°C schadet stark!
-* Volle Ausnutzung der Kapazität. Über 80% Nutzung der Nennkapazität ist nicht sinnvoll.
+### How to detect a overload LiPo
+* voltage dips under load ( < 3.3V per cell)
+* batterie after discharging very hot. > 60°C hurts badly!
+* total utilization of the capacity. > 80% Utilization of the nominal capacity is not meaningful.
 * Leerlauf-Zellspannung sollte nie unter 3.6V liegen oder fallen.
 
-Werden diese 4 Punkte berücksichtigt kann man eine hohe Zyklenanzahl von dem Lipo-Akku erwarten und somit mehr Spaß und Freude daran. 
+Consider these 4 points and you will have a high cycle number and more fun with the Lipo.
 
-Da ein Quadrocopter viel an Leistung benötigt aber gleichzeitig auch so leicht wie möglich sein muss, werden nur LiPo-Akkus für einen Quadrcopter verwendet. Eine normale LiPo Zelle kann eine Leistung von 3.7V erbringen, bei Quadrocoptern werden gerne Akkus eingesetzt, bei denen mehrere von diesen Zellen in Reihe geschaltet werden um eine höhere Leistung zu bringen. Um seine Batterie richtig einordnen zu können beschreibe ich im Folgenden meinen gekauften Akku.
+Because a quadcopter requires a lot of power but has to be as light as possible, there are only used Lipo-Batteries for a quadcopter. A normal lipo cell can produce a power of 3.7V. At quadcopters, there are mostly batteries used with more than one cell. The cells are connected in series to produce more power. To place your batterie right, i will describe my Lipo in the following text.
 
 ### Turnigy 3S LiPo-Pack 11,1V 2200mAh 20-30C 2C:
 
-* 3S LiPo-Pack: spezifierte Voltzahl, 3S - 3 x 3.7V LiPo Zellen in Reihenschaltung wird zu einer 11.1V Batterie.
-* 11,1V: müsste nach der vorherigen Erklärung klar sein
-* 2200 mAh (milli Ampere Stunden): hat eine Kapazität von 2200 mAh, der Akku kann also eine Leistung mit der spezifierten Voltzahl bei 2200mA für eine Stunde erbringen.
-* 20-30C: Burst Power einer Batterie, hier 20-30 mal die Kapazität von 2200mAh - der Akku kann also mit Power Burst 44-66A erbringen.  
-* 2C: steht nur manchmal dabei, steht für wie schnell der Akku aufgeladen werden kann. Bei 1C also 2200mA und bei 2C - 4400mAh. 
+* 3S LiPo-Pack: specific voltage, 3S - 3 x 3.7V LiPo cells connected in series = 11.1V Batterie.
+* 11,1V: should be clear after point 1
+* 2200 mAh (milli Ampere hours): has a capacity of 2200 mAh, the batterie can produce a power of the specific voltage at 2200 mA for one hour.
+* 20-30C: Burst Power of the Batterie, here 20-30 times the capacity of 2200mAh - the batterie can spend with power burst 44-66A.  
+* 2C: not always in the description, Stands for how fast the battery can be charged. At 1C thus 2200mA and at 2C - 4400mAh
 
-Mit all diesem Wissen ist nun klar dass ein LiPo-Akku vorsichtig behandelt werden muss und auch nicht falsch benutzt werden darf. Sie müssen vorsichtig geladen und entladen werden, außerdem sollte nicht unter ein gewisses Limit entladen werden, da es dann gefährlich wird wieder zu laden. Deshalb haben die Akkus ein gewisses Sicherheitsschaltsystem um gegen Kurzschlüsse zu schützen. Auch muss der Akku mit einem speziellen LiPo-Ladegerät geladen werden, welches die Möglichkeit hat die Ladegeschwindigkeit zu regulieren anhand von dem was es bei der Batterie ermittelt. Sobal der LiPo-Akku mehr als eine Zelle hat ist wichtig dass das Ladegerät eine Balancefunktion besitzt, welche die Spannung in den einzelnen LiPo Zellen gleichmäßig verteilt. Außerdem sollte das Ladegerät nach dem Vollladen automatisch abschalten. Somit also für ein geeignetes Ladegerät lieber mal 10€ mehr ausgeben und nicht zu arg sparen.
+With all this knowledge should be clear to treat the Lipo-Batterie careful and to use it in the right way. Charge and discharge them careful, also don't discharge under a certain limit, because you can't charge then it again. Only charge with a special LiPo-Charger, which has the ability to regulate the loadingspeed on the basis of what is determined by the batterie. If your batterie has more than one cell it's important to charge with the balance function, which distribute the voltrage in each cell uniformly. Also the charger should have the ability to stop charging after the Lipo is full. So just spend a bit more mony for a good charger. (my charger: iMAX B6AC RC Lipo NiMH 3S RC Akku Batterie Digitale Balance Charger)
 
-### Raspberry Pi Stromquelle
+## __Framework__:
 
-Nun brauchen aber nicht nur die Motoren eine Stromquelle sondern auch der Raspberry Pi. Dieser benötigt aber 5V als Eingangsspannung, die 11,1V aus dem LiPo-Akku würden ihn zerstören. Um also die richtige Spannung für den Raspberry Pi zu erhalten kann man einen DC-DC Wandler zwischen den Akku hängen der aus der 11,1V Spannung eine 5V Spannung erzeugt. Statt eines Spannungswandlers gibt es auch die Möglichkeit einen UBEC (Universal Battery Electronic Controller) zu verwenden, der die Voltzahl auf das reduziert was das Kontrollschaltsystem benötigt. Eine weitere Möglichkeit wäre eine zweite Batterie, zum Beispiel eine kleine Powerbank, die bereits die richtige Spannung liefert. Dadurch sinkt die Kapazität des LiPo-Akkus nicht so schnell aber der Quadrocopter muss mehr Gewicht tragen. 
+Most DIY quadcopters have a selfmade framework, but this was not the important aspect at my project so i bought a almost ready to fly set (DJI F450). The Framework should be great enougth to place an Arduino Uno, the batterie and some sensores and modules on it. You should also fix them on the quadcopter to save them from a crash. 
 
-## __Rahmen/Gerüst__:
+## __Arduino Uno__:
 
-Bei vielen DIY Quadrocoptern ist der Rahmen selbstgemacht. Da dies kein wichtiger Aspekt bei mir war habe ich mir ein fertiges Set gekauft, das bereits alles beinhaltet. Wer aber auch hier alles selbst erstellen möchte, sollte sich online mal erkundigen auf was man so achten muss.
+The Arduino Uno is a microcontroller board based on the ATmega328P. It has 14 digital input/output pins (of which 6 can be used as PWM outputs), 6 analog inputs, a 16 MHz quartz crystal, a USB connection, a power jack, an ICSP header and a reset button. It contains everything needed to support the microcontroller; simply connect it to a computer with a USB cable or power it with a AC-to-DC adapter or battery to get started. With the integrated development environment, which is supplied by Arduino, it's easy to upload the code onto the board. You can tinker with your UNO without worring too much about doing something wrong, worst case scenario you can replace the chip for a few dollars and start over again.
 
-Das Gerüst sollte allerdings groß genug sein, damit der Raspberry Pi, die Akkus und benötigte Sensoren darauf Platz finden. Diese Komponenten müssen außerdem fest befestigt werden und vor einem Crash geschützt werden. Eine Befestigungsmöglichkeit wären Velcro Stripes, doppelseitige Klebebänder, Kabelbinder usw.
-
-## __Sensoren und Module__:
-
-### __PCA9685 16 Channel 12 Bit PWM Servo Driver__:
-
-![pca9685.jpg](img/hardwarekomponenten/pca9685.jpg)
-
-Das PCA9685 Modul wird benötigt um ein sauberes PWM Signal zu erzeugen. Da der Raspberry Pi nur einen Hardware-PWM besitzt (GPIO18) und selbst bei diesem sogenannte [Jitter](https://de.wikipedia.org/wiki/Jitter) entstehen kann mit dem Raspberry Pi ohne weiteres kein Quadrocopter gut betrieben werden. Das PCA9685 (original von Adafruit) ist ein Breakout-Board mit 16 PWM-Anschlüssen. Die Servomotor-Steuerung ist I2C-gesteuert und verfügt über einen eingebauten Taktgeber, wodurch sie freilaufend ist. Lediglich 2 Pins bieten die Kontrolle der 16 PWM-Ausgänge. Die PWM-Frequenz ist bis ca. 16 KHz einstellbar.   
+## __Sensors and Modules__:
 
 ### __MPU6050__:
 
 ![mpu6050.jpg](img/hardwarekomponenten/mpu6050.jpg)
 
-Der MPU6050 ist eine IMU (Inertial Measurement Unit), der durch 3 Gyroscopes die Drehwinkel (pitch, roll, yaw) der Achsen und die Beschleunigung (Left-Right, Back-Forward, Up-Down) mit 3 Beschleunigungsmessern misst. Diese 6 Sensoren folgen dem Prinzip der Rechten-Hand-Regel (Daumen - X, Zeigefinger - Y, Mittelfinger - Z). Mit der Rechten-Hand-Regel ist es einfach herauszufinden, welches die positiven Richtungen der Achsen sind. Das folgende Diagramm verdeutlicht dies nocheinmal: 
+The most important sensor is the MPU6050 IMU (Intertial Measurement Unit), which has 3 Gyroscopes with the angles (pitch, roll, yaw) of the axis and 3 accelerometers (left-right, back-forward, up-down). You need the MPU6050 to correct continiously the stabilization of the drone. If the center of gravity is not perfect in the middle of the quadcopter, it will not take of perfect vertical and will crash. Also if there is a gust of wind, the quadcopter has to reacte on it and should it compensate, that the axis are again in the hover position. This 6 sensors are following the principal of the right-hand rule (thumb - X, index finger - Y, middle finger - Z). With the right-hand rule it's easy to check, which is the positive direction of each axis. The following diagramm will show you that:
 
 ![mpu6050axes.png](img/hardwarekomponenten/mpu6050axes.png)
 
-## __Raspberry Pi B+__:
+### __XBee Series 1 Pro__:
 
-Der Raspberry Pi ist ein Einplatinencomputer von der britischen Rasperry Pi Foundation. Beim Modell B+ stehen 40 GPIO Pins zur Verfügung. Für was ein einzelner Pin steht ist im diesem [Diagramm](https://www.google.de/search?q=J8+Header&rlz=1C1CHBF_deDE712DE712&espv=2&source=lnms&tbm=isch&sa=X&ved=0ahUKEwja2eTjguXSAhUFMJoKHS8dDJEQ_AUIBigB&biw=1536&bih=735#imgrc=1ckeso2zrbzqdM:) zu sehen. Mit dem Raspberry Pi arbeitet man am einfachsten mit einem Linuxsystem wie Ubuntu auf dem Arbeitsrechner, da man hier ein gutes Terminal um sich z.B. per SSH auf den Raspberry Pi zu verbinden. Beim Raspberry Pi an sich bietet sich das Betriebssystem Raspian an (hier das Raspian Jessie Lite). 
+
+
+### __Voltage converter__:
+
+Nun brauchen aber nicht nur die Motoren eine Stromquelle sondern auch der Raspberry Pi. Dieser benötigt aber 5V als Eingangsspannung, die 11,1V aus dem LiPo-Akku würden ihn zerstören. Um also die richtige Spannung für den Raspberry Pi zu erhalten kann man einen DC-DC Wandler zwischen den Akku hängen der aus der 11,1V Spannung eine 5V Spannung erzeugt. Statt eines Spannungswandlers gibt es auch die Möglichkeit einen UBEC (Universal Battery Electronic Controller) zu verwenden, der die Voltzahl auf das reduziert was das Kontrollschaltsystem benötigt. Eine weitere Möglichkeit wäre eine zweite Batterie, zum Beispiel eine kleine Powerbank, die bereits die richtige Spannung liefert. Dadurch sinkt die Kapazität des LiPo-Akkus nicht so schnell aber der Quadrocopter muss mehr Gewicht tragen. 
+
+
+
+
 

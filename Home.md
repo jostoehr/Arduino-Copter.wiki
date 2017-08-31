@@ -14,9 +14,9 @@ Welcome to my Quadcopter Wiki!
 
 	3.1 [Important Hardwarecomponents](#31-important-hardwarecomponents)
 
-4. [Erste Schritte](#4-erste-schritte)
+4. [First Steps](#4-first-steps)
 
-5. [Zusammenbau](#-zusammenbau)
+5. [Assembly](#5-assembly)
 
 5. [Software](#5-software)
     
@@ -66,9 +66,9 @@ Thus, the following article describes all the important components of a quadroco
 
 * [Hardwarecomponents](hardwarecomponents)
 
-## __4. Erste Schritte__
+## __4. First Steps__
 
-## __5. Zusammenbau__
+## __5. Assembly__
 
 Da das detaillierte Beschreiben des Zusammenbaus hier zuweit führen würde verweise ich gerne auf das Youtube-Tutorial von Arthur Konze. Dieses hat mir sehr weitergeholfen und ich habe mich daran orientiert. Im folgenden Artikel sind aber noch ein Paar Tipps und Tricks aufgeführt, die in bestimmten Situation hilfreich sein könnten.
 
